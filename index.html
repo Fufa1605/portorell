@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farell Octariandy — WordPress, Shopify &amp; UI/UX Web Developer</title>
+  <meta name="description" content="Portofolio resmi Farell Octariandy — WordPress (Elementor Pro), Shopify, Laravel, Vue.js, UI/UX Design, dan SEO Specialist asal Depok, Jawa Barat." />
+  <meta name="theme-color" content="#FFF9F3" />
+  <meta property="og:title" content="Farell Octariandy — WordPress, Shopify &amp; UI/UX Web Developer" />
+  <meta property="og:description" content="Berpengalaman lebih dari 2 tahun membangun website WordPress, Shopify, dan solusi digital responsif yang cepat dan SEO-friendly." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Preload Critical LCP Hero Image & Preconnect Fonts -->
+  <link rel="preload" as="image" href="assets/images/farell-portrait.webp" type="image/webp" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Non-Render-Blocking Google Font: Plus Jakarta Sans -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+  </noscript>
+
+  <!-- Static Minified Tailwind CSS (Zero Runtime JS Overhead) + Custom Styles -->
+  <link rel="stylesheet" href="css/tailwind.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-warm-white text-charcoal font-sans antialiased selection:bg-accent/30 selection:text-charcoal overflow-x-clip">
+
+  <!-- Ultra-Lightweight Official Remix Icon SVG Sprite (0 Extra Network Requests, ~3KB) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+    <symbol id="ic-arrow-up-right" viewBox="0 0 24 24" fill="currentColor"><path d="M16.0037 9.41421L7.39712 18.0208L5.98291 16.6066L14.5895 8H7.00373V6H18.0037V17H16.0037V9.41421Z"/></symbol>
+    <symbol id="ic-arrow-right" viewBox="0 0 24 24" fill="currentColor"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/></symbol>
+    <symbol id="ic-arrow-left" viewBox="0 0 24 24" fill="currentColor"><path d="M7.82843 10.9999H20V12.9999H7.82843L13.1924 18.3638L11.7782 19.778L4 11.9999L11.7782 4.22168L13.1924 5.63589L7.82843 10.9999Z"/></symbol>
+    <symbol id="ic-arrow-up" viewBox="0 0 24 24" fill="currentColor"><path d="M13.0001 7.82843V20H11.0001V7.82843L5.63614 13.1924L4.22192 11.7782L12.0001 4L19.7783 11.7782L18.3641 13.1924L13.0001 7.82843Z"/></symbol>
+    <symbol id="ic-menu" viewBox="0 0 24 24" fill="currentColor"><path d="M3 4H21V6H3V4ZM9 11H21V13H9V11ZM3 18H21V20H3V18Z"/></symbol>
+    <symbol id="ic-close" viewBox="0 0 24 24" fill="currentColor"><path d="M11.9997 10.5865L16.9495 5.63672L18.3637 7.05093L13.4139 12.0007L18.3637 16.9504L16.9495 18.3646L11.9997 13.4149L7.04996 18.3646L5.63574 16.9504L10.5855 12.0007L5.63574 7.05093L7.04996 5.63672L11.9997 10.5865Z"/></symbol>
+    <symbol id="ic-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M7.25361 18.4944L7.97834 18.917C9.18909 19.623 10.5651 20 12.001 20C16.4193 20 20.001 16.4183 20.001 12C20.001 7.58172 16.4193 4 12.001 4C7.5827 4 4.00098 7.58172 4.00098 12C4.00098 13.4363 4.37821 14.8128 5.08466 16.0238L5.50704 16.7478L4.85355 19.1494L7.25361 18.4944ZM2.00516 22L3.35712 17.0315C2.49494 15.5536 2.00098 13.8345 2.00098 12C2.00098 6.47715 6.47813 2 12.001 2C17.5238 2 22.001 6.47715 22.001 12C22.001 17.5228 17.5238 22 12.001 22C10.1671 22 8.44851 21.5064 6.97086 20.6447L2.00516 22ZM8.39232 7.30833C8.5262 7.29892 8.66053 7.29748 8.79459 7.30402C8.84875 7.30758 8.90265 7.31384 8.95659 7.32007C9.11585 7.33846 9.29098 7.43545 9.34986 7.56894C9.64818 8.24536 9.93764 8.92565 10.2182 9.60963C10.2801 9.76062 10.2428 9.95633 10.125 10.1457C10.0652 10.2428 9.97128 10.379 9.86248 10.5183C9.74939 10.663 9.50599 10.9291 9.50599 10.9291C9.50599 10.9291 9.40738 11.0473 9.44455 11.1944C9.45903 11.25 9.50521 11.331 9.54708 11.3991C9.57027 11.4368 9.5918 11.4705 9.60577 11.4938C9.86169 11.9211 10.2057 12.3543 10.6259 12.7616C10.7463 12.8783 10.8631 12.9974 10.9887 13.108C11.457 13.5209 11.9868 13.8583 12.559 14.1082L12.5641 14.1105C12.6486 14.1469 12.692 14.1668 12.8157 14.2193C12.8781 14.2457 12.9419 14.2685 13.0074 14.2858C13.0311 14.292 13.0554 14.2955 13.0798 14.2972C13.2415 14.3069 13.335 14.2032 13.3749 14.1555C14.0984 13.279 14.1646 13.2218 14.1696 13.2222V13.2238C14.2647 13.1236 14.4142 13.0888 14.5476 13.097C14.6085 13.1007 14.6691 13.1124 14.7245 13.1377C15.2563 13.3803 16.1258 13.7587 16.1258 13.7587L16.408 13.8832C16.4945 13.922 16.564 13.967 16.6151 14.0226C16.696 14.1107 16.7186 14.2367 16.7097 14.3578C16.6989 14.5048 16.6525 14.7037 16.5784 14.9096C16.4919 15.1497 16.3401 15.4055 16.1157 15.6227C15.8819 15.8492 15.5681 16.0405 15.1951 16.1627C14.8439 16.2778 14.4426 16.3326 14.0273 16.3064C13.4384 16.2692 12.8118 16.0824 12.1674 15.8056C10.8965 15.2597 9.76645 14.3652 8.88787 13.2286C8.32924 12.5059 7.8935 11.6904 7.60016 10.8229C7.35048 10.0846 7.23232 9.31838 7.31338 8.63682C7.37658 8.10557 7.64855 7.61992 8.07519 7.38632C8.17439 7.33202 8.28279 7.31602 8.39232 7.30833Z"/></symbol>
+    <symbol id="ic-mail" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4C2 3.44772 2.44772 3 3 3ZM12.0606 11.6829L5.64722 6.2377L4.35278 7.7623L12.0731 14.3171L19.6544 7.75616L18.3456 6.24384L12.0606 11.6829Z"/></symbol>
+    <symbol id="ic-phone" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16.42V19.9561C21 20.4811 20.5941 20.9167 20.0705 20.9537C19.6331 20.9846 19.2763 21 19 21C10.1634 21 3 13.8366 3 5C3 4.72371 3.01545 4.36687 3.04635 3.9295C3.08337 3.40588 3.51894 3 4.04386 3H7.5801C7.83678 3 8.05176 3.19442 8.07753 3.4498C8.10067 3.67907 8.12218 3.86314 8.14207 4.00202C8.34435 5.41472 8.75753 6.75936 9.3487 8.00303C9.44359 8.20265 9.38171 8.44159 9.20185 8.57006L7.04355 10.1118C8.35752 13.1811 10.8189 15.6425 13.8882 16.9565L15.4271 14.8019C15.5572 14.6199 15.799 14.5573 16.001 14.6532C17.2446 15.2439 18.5891 15.6566 20.0016 15.8584C20.1396 15.8782 20.3225 15.8995 20.5502 15.9225C20.8056 15.9483 21 16.1633 21 16.42Z"/></symbol>
+    <symbol id="ic-file-text" viewBox="0 0 24 24" fill="currentColor"><path d="M21 8V20.9932C21 21.5501 20.5552 22 20.0066 22H3.9934C3.44495 22 3 21.556 3 21.0082V2.9918C3 2.45531 3.4487 2 4.00221 2H14.9968L21 8ZM19 9H14V4H5V20H19V9ZM8 7H11V9H8V7ZM8 11H16V13H8V11ZM8 15H16V17H8V15Z"/></symbol>
+    <symbol id="ic-file-user" viewBox="0 0 24 24" fill="currentColor"><path d="M16 2L21 7V21.0082C21 21.556 20.5551 22 20.0066 22H3.9934C3.44476 22 3 21.5447 3 21.0082V2.9918C3 2.44405 3.44495 2 3.9934 2H16ZM12 11.5C13.3807 11.5 14.5 10.3807 14.5 9C14.5 7.61929 13.3807 6.5 12 6.5C10.6193 6.5 9.5 7.61929 9.5 9C9.5 10.3807 10.6193 11.5 12 11.5ZM7.52746 17H16.4725C16.2238 14.75 14.3164 13 12 13C9.68364 13 7.77624 14.75 7.52746 17Z"/></symbol>
+    <symbol id="ic-map-pin" viewBox="0 0 24 24" fill="currentColor"><path d="M18.364 17.364L12 23.7279L5.63604 17.364C2.12132 13.8492 2.12132 8.15076 5.63604 4.63604C9.15076 1.12132 14.8492 1.12132 18.364 4.63604C21.8787 8.15076 21.8787 13.8492 18.364 17.364ZM12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13Z"/></symbol>
+    <symbol id="ic-grad-cap" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L0 9L12 16L22 10.1667V17.5H24V9L12 2ZM3.99902 13.4905V18.0001C5.82344 20.429 8.72812 22.0001 11.9998 22.0001C15.2714 22.0001 18.1761 20.429 20.0005 18.0001L20.0001 13.4913L12.0003 18.1579L3.99902 13.4905Z"/></symbol>
+    <symbol id="ic-kanban" viewBox="0 0 24 24" fill="currentColor"><path d="M2 4C2 3.44772 2.44772 3 3 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4ZM16 19H20V5H16V19ZM14 5H10V19H14V5ZM4 5V19H8V5H4Z"/></symbol>
+    <symbol id="ic-team" viewBox="0 0 24 24" fill="currentColor"><path d="M12 11C14.7614 11 17 13.2386 17 16V22H7V16C7 13.2386 9.23858 11 12 11ZM5.5 14C5.5 14.3506 5.53495 14.6933 5.60163 15.0252C5.21792 15.3249 5 15.8056 5 16.3429V22H2V17.5C2 15.567 3.567 14 5.5 14ZM18.5 14C20.433 14 22 15.567 22 17.5V22H19V16.3429C19 15.8056 18.7821 15.3249 18.3984 15.0252C18.465 14.6933 18.5 14.3506 18.5 14ZM12 2C14.2091 2 16 3.79086 16 6C16 8.20914 14.2091 10 12 10C9.79086 10 8 8.20914 8 6C8 3.79086 9.79086 2 12 2ZM5.5 7C6.88071 7 8 8.11929 8 9.5C8 10.8807 6.88071 12 5.5 12C4.11929 12 3 10.8807 3 9.5C3 8.11929 4.11929 7 5.5 7ZM18.5 7C19.8807 7 21 8.11929 21 9.5C21 10.8807 19.8807 12 18.5 12C17.1193 12 16 10.8807 16 9.5C16 8.11929 17.1193 7 18.5 7Z"/></symbol>
+    <symbol id="ic-time" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22ZM13 12V7H11V14H17V12H13Z"/></symbol>
+    <symbol id="ic-chat" viewBox="0 0 24 24" fill="currentColor"><path d="M4.92893 19.0711C3.11929 17.2614 2 14.7614 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22H2L4.92893 19.0711ZM11 6V18H13V6H11ZM7 9V15H9V9H7ZM15 9V15H17V9H15Z"/></symbol>
+    <symbol id="ic-bulb" viewBox="0 0 24 24" fill="currentColor"><path d="M9.97308 18H11V13H7L13 5V10H17L11 18H14.0269C14.1589 17.2689 14.5681 16.5978 15.1716 16.0595C16.9061 14.5131 18 12.3711 18 10C18 5.58172 14.4183 2 10 2C5.58172 2 2 5.58172 2 10C2 12.3711 3.09386 14.5131 4.82843 16.0595C5.4319 16.5978 5.84111 17.2689 5.97308 18H9.97308ZM7 20H13V22H7V20Z" transform="translate(2 0)"/></symbol>
+    <symbol id="ic-wordpress" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM3.7 12C3.7 15.29 5.61 18.13 8.39 19.48L4.42 8.61C3.96 9.64 3.7 10.79 3.7 12ZM17.6 11.58C17.6 10.56 17.23 9.85 16.92 9.3C16.5 8.62 16.11 8.05 16.11 7.37C16.11 6.61 16.69 5.9 17.5 5.9L17.61 5.91C16.14 4.55 14.17 3.7 12 3.7C9.09 3.7 6.53 5.19 5.04 7.45L5.64 7.47C6.62 7.47 8.14 7.35 8.14 7.35C8.64 7.32 8.7 8.06 8.2 8.12C8.2 8.12 7.69 8.18 7.12 8.21L10.55 18.42L12.61 12.23L11.14 8.21C10.63 8.18 10.16 8.12 10.16 8.12C9.65 8.09 9.71 7.32 10.21 7.35C10.21 7.35 11.76 7.47 12.68 7.47C13.66 7.47 15.18 7.35 15.18 7.35C15.69 7.32 15.75 8.06 15.24 8.12C15.24 8.12 14.73 8.18 14.17 8.21L17.57 18.34L18.51 15.2C18.92 13.89 17.6 12.46 17.6 11.58ZM12.15 12.73L9.33 20.92C10.18 21.17 11.07 21.3 12 21.3C13.1 21.3 14.15 21.11 15.13 20.77C15.1 20.73 15.08 20.68 15.06 20.62L12.15 12.73ZM19.28 8.02C19.31 8.29 19.34 8.58 19.34 8.9C19.34 9.77 19.17 10.75 18.68 11.98L16.05 19.57C18.61 18.08 20.3 15.26 20.3 12C20.3 10.56 19.93 9.21 19.28 8.02Z"/></symbol>
+    <symbol id="ic-shop" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1C15.3137 1 18 3.68629 18 7V8H21C21.5523 8 22 8.44772 22 9V21C22 21.5523 21.5523 22 21 22H3C2.44772 22 2 21.5523 2 21V9C2 8.44772 2.44772 8 3 8H6V7C6 3.68629 8.68629 1 12 1ZM16 7C16 4.79086 14.2091 3 12 3C9.79086 3 8 4.79086 8 7V8H16V7ZM9 11H7V13C7 15.7614 9.23858 18 12 18C14.7614 18 17 15.7614 17 13V11H15V13C15 14.6569 13.6569 16 12 16C10.3431 16 9 14.6569 9 13V11Z"/></symbol>
+    <symbol id="ic-layout" viewBox="0 0 24 24" fill="currentColor"><path d="M22 9.999V20C22 20.5523 21.5523 21 21 21H13V9.999H22ZM11 15.999V21H3C2.44772 21 2 20.5523 2 20V15.999H11ZM11 3V13.999H2V4C2 3.44772 2.44772 3 3 3H11ZM21 3C21.5523 3 22 3.44772 22 4V7.999H13V3H21Z"/></symbol>
+    <symbol id="ic-chart" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3V19H21V21H3V3H5ZM20.2929 6.29289L21.7071 7.70711L16 13.4142L13 10.415L8.70711 14.7071L7.29289 13.2929L13 7.58579L16 10.585L20.2929 6.29289Z"/></symbol>
+    <symbol id="ic-user" viewBox="0 0 24 24" fill="currentColor"><path d="M20 22H18V20C18 18.3431 16.6569 17 15 17H9C7.34315 17 6 18.3431 6 20V22H4V20C4 17.2386 6.23858 15 9 15H15C17.7614 15 20 17.2386 20 20V22ZM12 13C8.68629 13 6 10.3137 6 7C6 3.68629 8.68629 1 12 1C15.3137 1 18 3.68629 18 7C18 10.3137 15.3137 13 12 13ZM12 11C14.2091 11 16 9.20914 16 7C16 4.79086 14.2091 3 12 3C9.79086 3 8 4.79086 8 7C8 9.20914 9.79086 11 12 11Z"/></symbol>
+    <symbol id="ic-quote" viewBox="0 0 24 24" fill="currentColor"><path d="M4.58341 17.3211C3.55316 16.2274 3 15 3 13.0103C3 9.51086 5.45651 6.37366 9.03059 4.82318L9.92328 6.20079C6.58804 8.00539 5.93618 10.346 5.67564 11.822C6.21263 11.5443 6.91558 11.4466 7.60471 11.5105C9.40908 11.6778 10.8312 13.159 10.8312 15C10.8312 16.933 9.26416 18.5 7.33116 18.5C6.2581 18.5 5.23196 18.0095 4.58341 17.3211ZM14.5834 17.3211C13.5532 16.2274 13 15 13 13.0103C13 9.51086 15.4565 6.37366 19.0306 4.82318L19.9233 6.20079C16.588 8.00539 15.9362 10.346 15.6756 11.822C16.2126 11.5443 16.9156 11.4466 17.6047 11.5105C19.4091 11.6778 20.8312 13.159 20.8312 15C20.8312 16.933 19.2642 18.5 17.3312 18.5C16.2581 18.5 15.232 18.0095 14.5834 17.3211Z"/></symbol>
+    <symbol id="ic-copy" viewBox="0 0 24 24" fill="currentColor"><path d="M6.9998 6V3C6.9998 2.44772 7.44752 2 7.9998 2H19.9998C20.5521 2 20.9998 2.44772 20.9998 3V17C20.9998 17.5523 20.5521 18 19.9998 18H16.9998V20.9991C16.9998 21.5519 16.5499 22 15.993 22H4.00666C3.45059 22 3 21.5554 3 20.9991L3.0026 7.00087C3.0027 6.44811 3.45264 6 4.00942 6H6.9998ZM5.00242 8L5.00019 20H14.9998V8H5.00242ZM8.9998 6H16.9998V16H18.9998V4H8.9998V6Z"/></symbol>
+  </svg>
+
+  <!-- =========================================================
+       BAGIAN 01 — NAVIGASI DI ATAS (NON-STICKY, RESPONSIF)
+       ========================================================= -->
+  <header id="site-header" class="absolute top-0 inset-x-0 z-50 px-3.5 sm:px-6 lg:px-8 pt-3.5 sm:pt-5">
+    <nav aria-label="Navigasi Utama" class="nav-shell max-w-editorial mx-auto flex items-center justify-between gap-3 sm:gap-4 px-4 sm:px-6 lg:px-7 py-2.5 sm:py-3 rounded-full bg-warm-white/90 border border-charcoal/10 transition-colors duration-300">
+      <a href="#home" class="flex items-center shrink-0 group focus:outline-none" aria-label="Beranda Farell Octariandy">
+        <img src="assets/images/farell-logo.webp" alt="Farell Octariandy" width="320" height="63" decoding="async" class="h-[18px] sm:h-[21px] lg:h-[22px] w-auto object-contain transition-opacity duration-300 group-hover:opacity-70" />
+      </a>
+
+      <ul class="hidden lg:flex items-center gap-6 xl:gap-8 text-[14px] font-medium text-charcoal/80">
+        <li><a href="#home" class="nav-link is-active hover:text-charcoal transition-colors py-1" data-section="home">Beranda</a></li>
+        <li><a href="#about" class="nav-link hover:text-charcoal transition-colors py-1" data-section="about">Tentang Saya</a></li>
+        <li><a href="#services" class="nav-link hover:text-charcoal transition-colors py-1" data-section="services">Layanan</a></li>
+        <li><a href="#experience" class="nav-link hover:text-charcoal transition-colors py-1" data-section="experience">Pengalaman</a></li>
+        <li><a href="#portfolio" class="nav-link hover:text-charcoal transition-colors py-1" data-section="portfolio">Portofolio</a></li>
+        <li><a href="#testimonials" class="nav-link hover:text-charcoal transition-colors py-1" data-section="testimonials">Testimoni</a></li>
+      </ul>
+
+      <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+        <a href="#contact" class="magnetic-btn hidden sm:inline-flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-accent text-charcoal text-[13.5px] sm:text-[14px] font-semibold hover:bg-charcoal hover:text-warm-white transition-colors duration-300">
+          <span>Hubungi Saya</span>
+          <svg class="w-4 h-4 shrink-0" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-charcoal/15 text-charcoal hover:bg-light-surface transition-colors">
+          <svg class="menu-icon-open w-5 h-5" aria-hidden="true"><use href="#ic-menu"/></svg>
+          <svg class="menu-icon-close hidden w-5 h-5" aria-hidden="true"><use href="#ic-close"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Menu Drawer Mobile & Tablet -->
+    <div id="mobile-menu" class="lg:hidden hidden mt-3 max-w-editorial mx-auto rounded-2xl bg-warm-white border border-charcoal/10 shadow-xl p-5 sm:p-6 max-h-[80svh] overflow-y-auto">
+      <ul class="flex flex-col gap-1 text-[15px] sm:text-base font-medium">
+        <li><a href="#home" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-light-surface transition-colors">Beranda</a></li>
+        <li><a href="#about" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-light-surface transition-colors">Tentang Saya</a></li>
+        <li><a href="#services" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-light-surface transition-colors">Layanan</a></li>
+        <li><a href="#experience" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-light-surface transition-colors">Pengalaman</a></li>
+        <li><a href="#portfolio" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-light-surface transition-colors">Portofolio</a></li>
+        <li><a href="#testimonials" class="mobile-nav-link block py-2.5 px-3 rounded-lg hover:bg-light-surface transition-colors">Testimoni</a></li>
+      </ul>
+      <div class="mt-4 pt-4 border-t border-charcoal/10 flex flex-col gap-3">
+        <a href="#contact" class="mobile-nav-link inline-flex items-center justify-center gap-2 w-full py-3 rounded-full bg-accent text-charcoal font-semibold text-sm">
+          <span>Hubungi Saya</span>
+          <svg class="w-4 h-4 shrink-0" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg>
+        </a>
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-warm-grey px-1">
+          <span>Depok, Jawa Barat</span>
+          <a href="mailto:farelloctariandy123@gmail.com" class="hover:text-charcoal break-all">farelloctariandy123@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         BAGIAN 02 — HERO SECTION (FAST LCP, ZERO LAG MOTION)
+         ========================================================= -->
+    <section id="home" class="hero-section relative pt-24 sm:pt-28 lg:pt-28 overflow-hidden bg-warm-white border-b border-charcoal/10">
+      <div class="hero-grid-layer absolute -inset-4 bg-grid-warm pointer-events-none" aria-hidden="true"></div>
+      <div class="hero-peach-wash absolute inset-x-0 bottom-0 h-[40%] sm:h-[42%] lg:h-[44%] pointer-events-none" aria-hidden="true"></div>
+
+      <div class="hero-watermark-wrap absolute inset-x-0 top-[20%] sm:top-[16%] lg:top-[14%] flex justify-center pointer-events-none select-none overflow-hidden" aria-hidden="true">
+        <span class="hero-watermark font-extrabold uppercase tracking-[0.04em] text-[24vw] sm:text-[19vw] lg:text-[15.5vw] leading-none text-charcoal/[0.04] whitespace-nowrap">
+          FARELL
+        </span>
+      </div>
+
+      <div class="relative z-10 max-w-editorial w-full mx-auto px-4 sm:px-7 lg:px-10">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-7 md:gap-6 items-end">
+
+          <!-- KIRI: Headline, Role, Intro & CTA -->
+          <div class="md:col-span-7 lg:col-span-5 md:self-start pt-2 sm:pt-4 lg:pt-4 pb-2 md:pb-10 lg:pb-14 z-20">
+            <h1 class="font-extrabold tracking-[-0.015em] leading-[1.08] text-charcoal">
+              <span class="hero-line-mask block overflow-hidden pb-1">
+                <span class="hero-line block text-[clamp(2.25rem,8.5vw,3.95rem)] md:text-[clamp(2.5rem,4.6vw,4.1rem)]">HALO, SAYA</span>
+              </span>
+              <span class="hero-line-mask block overflow-hidden pb-1">
+                <span class="hero-line block text-[clamp(2.65rem,10.5vw,4.65rem)] md:text-[clamp(2.9rem,5.4vw,4.85rem)]">FARELL</span>
+              </span>
+            </h1>
+
+            <p class="hero-fade mt-3 inline-block text-sm sm:text-[15px] font-semibold text-charcoal pb-1.5 border-b-2 border-accent">
+              WordPress &amp; Shopify Developer
+            </p>
+
+            <p class="hero-fade mt-5 text-[14.5px] sm:text-[15.5px] leading-[1.75] text-charcoal/85 max-w-md">
+              Berpengalaman lebih dari 2 tahun membangun website WordPress (Elementor Pro) dan Shopify yang responsif, cepat, SEO-friendly, serta selaras dengan desain UI/UX Figma.
+            </p>
+
+            <div class="hero-fade mt-6 flex flex-wrap items-center gap-3.5 sm:gap-4">
+              <a href="#portfolio" class="magnetic-btn inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 rounded-full bg-charcoal text-warm-white text-sm font-semibold hover:bg-accent hover:text-charcoal transition-colors duration-300">
+                <span>Lihat Portofolio</span>
+                <svg class="w-4 h-4 shrink-0" aria-hidden="true"><use href="#ic-arrow-right"/></svg>
+              </a>
+              <a href="assets/Farell-Octariandy-CV.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 text-sm font-semibold text-charcoal hover:text-accent-deep transition-colors">
+                <svg class="w-4 h-4 shrink-0" aria-hidden="true"><use href="#ic-file-text"/></svg>
+                <span>Unduh CV</span>
+              </a>
+            </div>
+
+            <!-- Kontak Cepat khusus Tablet (md–lg) -->
+            <div class="hero-fade hidden md:flex lg:hidden items-center gap-3 mt-7 pt-5 border-t border-charcoal/10">
+              <span class="text-xs font-bold uppercase tracking-[0.12em] text-warm-grey mr-1">Kontak Cepat</span>
+              <a href="https://wa.me/6285765025815" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Farell" class="social-icon-btn">
+                <svg class="w-[18px] h-[18px]" aria-hidden="true"><use href="#ic-whatsapp"/></svg>
+              </a>
+              <a href="mailto:farelloctariandy123@gmail.com" aria-label="Email Farell" class="social-icon-btn">
+                <svg class="w-[17px] h-[17px]" aria-hidden="true"><use href="#ic-mail"/></svg>
+              </a>
+              <a href="tel:+6285765025815" aria-label="Telepon Farell" class="social-icon-btn">
+                <svg class="w-[17px] h-[17px]" aria-hidden="true"><use href="#ic-phone"/></svg>
+              </a>
+              <a href="assets/Farell-Octariandy-CV.pdf" target="_blank" rel="noopener noreferrer" aria-label="Lihat CV PDF" class="social-icon-btn">
+                <svg class="w-[17px] h-[17px]" aria-hidden="true"><use href="#ic-file-user"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- TENGAH: LCP Portrait (WebP 26KB + fetchpriority high + explicit width/height) -->
+          <div class="md:col-span-5 lg:col-span-4 self-end relative flex items-end justify-center order-3 md:order-2 pt-2 lg:pt-6">
+            <div class="hero-portrait-wrap relative z-10 w-[235px] sm:w-[285px] md:w-[295px] lg:w-[355px] xl:w-[390px] flex items-end justify-center">
+              <div class="hero-portrait-stage w-full flex items-end justify-center">
+                <img
+                  src="assets/images/farell-portrait.webp"
+                  alt="Potret Farell Octariandy"
+                  width="488"
+                  height="750"
+                  fetchpriority="high"
+                  decoding="sync"
+                  class="hero-portrait w-full h-auto object-contain object-bottom select-none"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- KANAN (Desktop) / RINGKAS (Mobile): Kontak Cepat + Title -->
+          <div class="md:hidden lg:flex lg:col-span-3 lg:self-stretch flex flex-col justify-between pb-2 lg:pb-12 pt-1 lg:pt-5 order-2 lg:order-3 z-20 gap-6 lg:gap-12">
+            <div class="hero-fade flex flex-wrap lg:flex-col lg:items-end items-center justify-between gap-3">
+              <span class="text-xs font-bold uppercase tracking-[0.14em] text-warm-grey">Kontak Cepat</span>
+              <div class="flex items-center gap-2 sm:gap-2.5">
+                <a href="https://wa.me/6285765025815" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Farell" title="WhatsApp" class="social-icon-btn">
+                  <svg class="w-[18px] h-[18px]" aria-hidden="true"><use href="#ic-whatsapp"/></svg>
+                </a>
+                <a href="mailto:farelloctariandy123@gmail.com" aria-label="Email Farell" title="Email" class="social-icon-btn">
+                  <svg class="w-[17px] h-[17px]" aria-hidden="true"><use href="#ic-mail"/></svg>
+                </a>
+                <a href="tel:+6285765025815" aria-label="Telepon Farell" title="Telepon" class="social-icon-btn">
+                  <svg class="w-[17px] h-[17px]" aria-hidden="true"><use href="#ic-phone"/></svg>
+                </a>
+                <a href="assets/Farell-Octariandy-CV.pdf" target="_blank" rel="noopener noreferrer" aria-label="Lihat CV PDF" title="Lihat CV (PDF)" class="social-icon-btn">
+                  <svg class="w-[17px] h-[17px]" aria-hidden="true"><use href="#ic-file-user"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-fade flex items-end justify-between lg:block lg:text-right">
+              <p class="font-extrabold uppercase tracking-[-0.01em] leading-[1.15] text-xl sm:text-2xl lg:text-[1.9rem] text-charcoal">
+                WEB<br class="hidden lg:inline" />
+                DEVELOPER<br class="hidden lg:inline" />
+                <span class="text-accent-deep">&amp; UI/UX</span>
+              </p>
+              <p class="lg:mt-2 inline-flex items-center gap-1.5 text-xs font-medium text-warm-grey lg:justify-end">
+                <svg class="w-3.5 h-3.5 text-accent-deep shrink-0" aria-hidden="true"><use href="#ic-map-pin"/></svg>
+                <span>Depok, Jawa Barat</span>
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 03 — TENTANG SAYA + HARD SKILL & SOFT SKILL MODERN
+         ========================================================= -->
+    <section id="about" class="py-16 sm:py-24 lg:py-32 bg-warm-white">
+      <div class="max-w-editorial mx-auto px-4 sm:px-7 lg:px-10">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+
+          <!-- Kolom Kiri: Potret Modern dengan Offset Frame -->
+          <div class="lg:col-span-5 reveal-block">
+            <div class="relative max-w-[380px] sm:max-w-[420px] lg:max-w-none mx-auto">
+              <div class="hidden sm:block absolute -bottom-3 -right-3 inset-0 rounded-2xl border border-accent/45 pointer-events-none" aria-hidden="true"></div>
+
+              <div class="about-frame relative rounded-2xl overflow-hidden bg-gradient-to-b from-peach/35 via-peach/55 to-accent/25 border border-charcoal/10 pt-8 px-6 flex justify-center">
+                <img
+                  src="assets/images/farell-portrait.webp"
+                  alt="Farell Octariandy — Web Developer"
+                  width="488"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                  class="parallax-img w-[215px] sm:w-[265px] lg:w-[300px] h-auto object-contain object-bottom translate-y-2"
+                />
+              </div>
+
+              <div class="mt-5 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-[13px] px-1">
+                <span class="inline-flex items-center gap-2 font-semibold text-charcoal">
+                  <svg class="w-4 h-4 text-accent-deep shrink-0" aria-hidden="true"><use href="#ic-grad-cap"/></svg>
+                  <span>S1 Sistem Informasi &mdash; Univ. Nusa Mandiri</span>
+                </span>
+                <span class="font-bold text-accent-deep">IPK 3.7 / 4.0</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan: Narasi + 4 Metrik Modern -->
+          <div class="lg:col-span-7">
+            <div class="reveal-block">
+              <p class="section-eyebrow">TENTANG SAYA</p>
+              <h2 class="mt-3 text-[1.75rem] sm:text-4xl lg:text-[2.6rem] font-extrabold tracking-[-0.015em] leading-[1.18] text-charcoal">
+                Fokus pada Website yang Rapi, Cepat, dan Nyaman Dipakai
+              </h2>
+            </div>
+
+            <div class="reveal-block mt-6 space-y-4 text-[15px] sm:text-base leading-[1.85] text-charcoal/80">
+              <p>
+                Saya <strong class="text-charcoal font-semibold">Farell Octariandy</strong>, WordPress dan Shopify Developer asal Depok dengan pengalaman lebih dari 2 tahun membangun website responsif dari tahap instalasi sampai tayang.
+              </p>
+              <p>
+                Sehari-hari saya bekerja menggunakan Elementor Pro, kustomisasi tema Shopify, serta mengembangkan tampilan dan sistem web memakai HTML, CSS, JavaScript, Vue.js, dan Laravel. Saya juga terbiasa menerjemahkan desain Figma, berkoordinasi dengan tim maupun klien, menangani SEO On-Page, hingga integrasi Google Tag Manager dan Meta Pixel.
+              </p>
+            </div>
+
+            <div class="reveal-block mt-10 pt-8 border-t border-charcoal/15 grid grid-cols-2 sm:grid-cols-4 gap-y-6 gap-x-5">
+              <div class="pl-3.5 border-l-2 border-accent">
+                <p class="text-2xl sm:text-3xl font-extrabold text-charcoal">2<span class="text-accent-deep">+</span></p>
+                <p class="mt-1 text-xs font-bold text-charcoal">Tahun Pengalaman</p>
+                <p class="mt-0.5 text-xs text-warm-grey">WordPress &amp; Shopify</p>
+              </div>
+              <div class="pl-3.5 border-l-2 border-charcoal/15">
+                <p class="text-2xl sm:text-3xl font-extrabold text-charcoal">4</p>
+                <p class="mt-1 text-xs font-bold text-charcoal">Pengalaman Kerja</p>
+                <p class="mt-0.5 text-xs text-warm-grey">PFN, Prosesin, Jasanya</p>
+              </div>
+              <div class="pl-3.5 border-l-2 border-charcoal/15">
+                <p class="text-2xl sm:text-3xl font-extrabold text-charcoal">3.7</p>
+                <p class="mt-1 text-xs font-bold text-charcoal">IPK S1 (4.0)</p>
+                <p class="mt-0.5 text-xs text-warm-grey">Univ. Nusa Mandiri</p>
+              </div>
+              <div class="pl-3.5 border-l-2 border-accent">
+                <p class="text-2xl sm:text-3xl font-extrabold text-charcoal">#1</p>
+                <p class="mt-1 text-xs font-bold text-charcoal">Finalis UI/UX</p>
+                <p class="mt-0.5 text-xs text-warm-grey">HMTI Univ. Al Azhar</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- =======================================================
+             KEAHLIAN MODERN: HARD SKILL (23 TOOLS) & SOFT SKILL
+             ======================================================= -->
+        <div id="skills" class="mt-16 sm:mt-20 lg:mt-24 pt-12 sm:pt-16 border-t border-charcoal/15 space-y-14">
+
+          <!-- Hard Skill Modern Grid + Filter Kategori -->
+          <div class="reveal-block">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-8">
+              <div>
+                <p class="section-eyebrow">HARD SKILL</p>
+                <h3 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-[-0.015em] text-charcoal">Teknologi &amp; Tools Utama</h3>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter Hard Skill">
+                <button type="button" class="skill-filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+                <button type="button" class="skill-filter-btn" data-filter="cms" role="tab" aria-selected="false">CMS &amp; Toko</button>
+                <button type="button" class="skill-filter-btn" data-filter="dev" role="tab" aria-selected="false">Web &amp; Framework</button>
+                <button type="button" class="skill-filter-btn" data-filter="growth" role="tab" aria-selected="false">UI/UX &amp; SEO</button>
+                <button type="button" class="skill-filter-btn" data-filter="ai" role="tab" aria-selected="false">AI Tools</button>
+              </div>
+            </div>
+
+            <div id="hard-skills-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-4">
+
+              <div class="skill-logo-card" data-category="cms">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/wordpress/wordpress-plain.svg" alt="Logo WordPress" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">WordPress</p>
+                  <p class="skill-sub">CMS Website</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="cms">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.simpleicons.org/elementor/92003B" alt="Logo Elementor Pro" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Elementor Pro</p>
+                  <p class="skill-sub">Page Builder</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="cms">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.simpleicons.org/shopify/7AB55C" alt="Logo Shopify" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Shopify</p>
+                  <p class="skill-sub">E-Commerce</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="dev">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/laravel/laravel-original.svg" alt="Logo Laravel" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Laravel</p>
+                  <p class="skill-sub">PHP Framework</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="dev">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vuejs/vuejs-original.svg" alt="Logo Vue.js" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Vue.js</p>
+                  <p class="skill-sub">Front-End JS</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="dev">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="Logo HTML5" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">HTML5</p>
+                  <p class="skill-sub">Markup Web</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="dev">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="Logo CSS3" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">CSS3</p>
+                  <p class="skill-sub">Layout &amp; Styling</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="dev">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="Logo JavaScript" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">JavaScript</p>
+                  <p class="skill-sub">Interaksi Web</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="growth">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" alt="Logo Figma" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Figma</p>
+                  <p class="skill-sub">UI/UX Design</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="growth">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.simpleicons.org/semrush/FF642D" alt="Logo Semrush" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Semrush</p>
+                  <p class="skill-sub">SEO &amp; Riset Keyword</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="growth">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.simpleicons.org/googlesearchconsole/458CF5" alt="Logo Google Search Console" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Search Console</p>
+                  <p class="skill-sub">Indexing &amp; SEO</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="growth">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.simpleicons.org/googleanalytics/E37400" alt="Logo Google Analytics" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Google Analytics</p>
+                  <p class="skill-sub">Analisis Trafik</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="growth">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.simpleicons.org/googletagmanager/246FDB" alt="Logo Google Tag Manager" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Tag Manager</p>
+                  <p class="skill-sub">Tracking Event</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="growth">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.simpleicons.org/meta/0467DF" alt="Logo Meta Pixel" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Meta Pixel</p>
+                  <p class="skill-sub">Ads Analytics</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="growth">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.simpleicons.org/lighthouse/F44B21" alt="Logo SEO & Speed Optimization" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">SEO &amp; Speed</p>
+                  <p class="skill-sub">On-Page &amp; Core</p>
+                </div>
+              </div>
+
+              <!-- AI Tools -->
+              <div class="skill-logo-card" data-category="ai">
+                <span class="skill-icon-box">
+                  <img src="assets/icons/skills/chatgpt.svg" alt="Logo ChatGPT" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">ChatGPT</p>
+                  <p class="skill-sub">AI Workflow</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="ai">
+                <span class="skill-icon-box">
+                  <img src="assets/icons/skills/gemini.svg" alt="Logo Google Gemini" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Gemini</p>
+                  <p class="skill-sub">Google AI</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="ai">
+                <span class="skill-icon-box">
+                  <img src="assets/icons/skills/claude.svg" alt="Logo Claude AI" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Claude</p>
+                  <p class="skill-sub">Coding &amp; Riset AI</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="ai">
+                <span class="skill-icon-box">
+                  <img src="assets/icons/skills/deepseek.svg" alt="Logo DeepSeek" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">DeepSeek</p>
+                  <p class="skill-sub">Reasoning AI</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="dev">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.simpleicons.org/xampp/FB7A24" alt="Logo XAMPP" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">XAMPP</p>
+                  <p class="skill-sub">Local Server</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="dev">
+                <span class="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/visualbasic/visualbasic-original.svg" alt="Logo VB.NET" width="24" height="24" class="skill-brand-logo" loading="lazy" decoding="async" />
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">VB.NET</p>
+                  <p class="skill-sub">Web Feature</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="cms">
+                <span class="skill-icon-box">
+                  <svg class="skill-brand-logo" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="2" y="2" width="9.2" height="9.2" fill="#F25022"/>
+                    <rect x="12.8" y="2" width="9.2" height="9.2" fill="#7FBA00"/>
+                    <rect x="2" y="12.8" width="9.2" height="9.2" fill="#00A4EF"/>
+                    <rect x="12.8" y="12.8" width="9.2" height="9.2" fill="#FFB900"/>
+                  </svg>
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">MS Office</p>
+                  <p class="skill-sub">Dokumentasi</p>
+                </div>
+              </div>
+
+              <div class="skill-logo-card" data-category="growth">
+                <span class="skill-icon-box">
+                  <svg class="w-[22px] h-[22px] text-accent-deep" aria-hidden="true"><use href="#ic-kanban"/></svg>
+                </span>
+                <div class="min-w-0">
+                  <p class="skill-name">Project Mgmt</p>
+                  <p class="skill-sub">Timeline &amp; Tim</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Soft Skill Modern Bento Row -->
+          <div class="reveal-block">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-7">
+              <div>
+                <p class="section-eyebrow">SOFT SKILL</p>
+                <h3 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-[-0.015em] text-charcoal">Cara Kerja &amp; Kolaborasi</h3>
+              </div>
+              <p class="text-xs sm:text-sm text-warm-grey">Prinsip kerja bersama tim &amp; klien</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+              <div class="soft-skill-card group">
+                <div class="flex items-center justify-between w-full mb-5">
+                  <span class="soft-skill-icon">
+                    <svg class="w-5 h-5" aria-hidden="true"><use href="#ic-team"/></svg>
+                  </span>
+                  <span class="text-xs font-bold text-warm-grey">01</span>
+                </div>
+                <h4 class="text-base font-bold text-charcoal">Kerja Sama Tim</h4>
+                <p class="mt-1.5 text-[13.5px] leading-relaxed text-warm-grey">Terbiasa berkolaborasi dengan tim desain, developer back-end, dan marketing.</p>
+              </div>
+
+              <div class="soft-skill-card group">
+                <div class="flex items-center justify-between w-full mb-5">
+                  <span class="soft-skill-icon">
+                    <svg class="w-5 h-5" aria-hidden="true"><use href="#ic-time"/></svg>
+                  </span>
+                  <span class="text-xs font-bold text-warm-grey">02</span>
+                </div>
+                <h4 class="text-base font-bold text-charcoal">Manajemen Waktu</h4>
+                <p class="mt-1.5 text-[13.5px] leading-relaxed text-warm-grey">Menjaga jadwal pengerjaan proyek tetap rapi dan sesuai timeline klien.</p>
+              </div>
+
+              <div class="soft-skill-card group">
+                <div class="flex items-center justify-between w-full mb-5">
+                  <span class="soft-skill-icon">
+                    <svg class="w-5 h-5" aria-hidden="true"><use href="#ic-chat"/></svg>
+                  </span>
+                  <span class="text-xs font-bold text-warm-grey">03</span>
+                </div>
+                <h4 class="text-base font-bold text-charcoal">Komunikasi yang Baik</h4>
+                <p class="mt-1.5 text-[13.5px] leading-relaxed text-warm-grey">Menyampaikan progres, revisi, dan solusi teknis dengan jelas kepada klien.</p>
+              </div>
+
+              <div class="soft-skill-card group">
+                <div class="flex items-center justify-between w-full mb-5">
+                  <span class="soft-skill-icon">
+                    <svg class="w-5 h-5" aria-hidden="true"><use href="#ic-bulb"/></svg>
+                  </span>
+                  <span class="text-xs font-bold text-warm-grey">04</span>
+                </div>
+                <h4 class="text-base font-bold text-charcoal">Adaptif &amp; Cepat Belajar</h4>
+                <p class="mt-1.5 text-[13.5px] leading-relaxed text-warm-grey">Cepat menyesuaikan diri dengan tools, alur kerja, dan kebutuhan proyek baru.</p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 04 — LAYANAN / APA YANG SAYA KERJAKAN
+         ========================================================= -->
+    <section id="services" class="cv-auto py-16 sm:py-24 lg:py-32 bg-warm-white border-t border-charcoal/10">
+      <div class="max-w-editorial mx-auto px-4 sm:px-7 lg:px-10">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-end mb-10 sm:mb-14">
+          <div class="lg:col-span-7 reveal-block">
+            <p class="section-eyebrow">LAYANAN</p>
+            <h2 class="mt-3 text-[1.7rem] sm:text-4xl lg:text-[2.65rem] font-extrabold tracking-[-0.015em] leading-[1.15] text-charcoal">
+              Membangun Solusi Digital yang Memberi Dampak Nyata
+            </h2>
+          </div>
+          <div class="lg:col-span-5 reveal-block">
+            <p class="text-[14.5px] sm:text-base leading-[1.75] text-warm-grey">
+              Layanan pengembangan website, e-commerce, dan UI/UX yang terstruktur agar produk digital Anda tampil profesional, cepat diakses, dan mudah dikelola.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-5 sm:gap-6 lg:gap-7">
+
+          <article class="service-card lg:col-span-7 group rounded-2xl bg-light-surface border border-charcoal/10 p-6 sm:p-8 lg:p-10 flex flex-col justify-between min-h-[210px] sm:min-h-[250px] hover:border-accent">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold tracking-[0.12em] text-accent-deep">01</span>
+              <svg class="w-6 h-6 text-charcoal/70 transition-colors duration-300 group-hover:text-accent-deep" aria-hidden="true"><use href="#ic-wordpress"/></svg>
+            </div>
+            <div class="mt-7 sm:mt-9">
+              <h3 class="text-xl sm:text-[1.45rem] lg:text-[1.6rem] font-bold leading-snug text-charcoal">Pengembangan WordPress &amp; Elementor Pro</h3>
+              <p class="mt-2.5 sm:mt-3 text-[14.5px] sm:text-[15px] leading-[1.75] text-warm-grey max-w-xl">
+                Pembuatan dan pengelolaan website WordPress dari instalasi hingga publikasi, landing page responsif dengan Elementor Pro, kustomisasi tema/plugin, keamanan, dan perbaikan bug.
+              </p>
+            </div>
+          </article>
+
+          <article class="service-card lg:col-span-5 group rounded-2xl bg-peach/60 bg-grid-peach border border-accent/35 p-6 sm:p-8 lg:p-10 flex flex-col justify-between min-h-[210px] sm:min-h-[250px] hover:border-charcoal/40">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold tracking-[0.12em] text-charcoal">02</span>
+              <svg class="w-6 h-6 text-charcoal/80 transition-colors duration-300 group-hover:text-charcoal" aria-hidden="true"><use href="#ic-shop"/></svg>
+            </div>
+            <div class="mt-7 sm:mt-9">
+              <h3 class="text-xl sm:text-[1.45rem] lg:text-[1.6rem] font-bold leading-snug text-charcoal">Kustomisasi Toko Shopify</h3>
+              <p class="mt-2.5 sm:mt-3 text-[14.5px] sm:text-[15px] leading-[1.75] text-charcoal/85">
+                Kustomisasi tema Shopify, integrasi sistem pembayaran, serta pembuatan halaman produk dan landing page yang optimal untuk konversi di perangkat mobile maupun desktop.
+              </p>
+            </div>
+          </article>
+
+          <article class="service-card lg:col-span-5 group rounded-2xl bg-charcoal text-warm-white p-6 sm:p-8 lg:p-10 flex flex-col justify-between min-h-[210px] sm:min-h-[250px]">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold tracking-[0.12em] text-accent">03</span>
+              <svg class="w-6 h-6 text-warm-white/75 transition-colors duration-300 group-hover:text-accent" aria-hidden="true"><use href="#ic-layout"/></svg>
+            </div>
+            <div class="mt-7 sm:mt-9">
+              <h3 class="text-xl sm:text-[1.45rem] lg:text-[1.6rem] font-bold leading-snug text-warm-white">UI/UX Design &amp; Figma ke Website</h3>
+              <p class="mt-2.5 sm:mt-3 text-[14.5px] sm:text-[15px] leading-[1.75] text-warm-white/80">
+                Analisis profil dan ekspektasi pengguna untuk merancang alur antarmuka yang intuitif, lalu menerjemahkan desain Figma ke tampilan website yang akurat.
+              </p>
+            </div>
+          </article>
+
+          <article class="service-card lg:col-span-7 group rounded-2xl bg-warm-white border border-charcoal/15 p-6 sm:p-8 lg:p-10 flex flex-col justify-between min-h-[210px] sm:min-h-[250px] hover:border-accent">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold tracking-[0.12em] text-accent-deep">04</span>
+              <svg class="w-6 h-6 text-charcoal/70 transition-colors duration-300 group-hover:text-accent-deep" aria-hidden="true"><use href="#ic-chart"/></svg>
+            </div>
+            <div class="mt-7 sm:mt-9">
+              <h3 class="text-xl sm:text-[1.45rem] lg:text-[1.6rem] font-bold leading-snug text-charcoal">Web Development, SEO &amp; Integrasi Analitik</h3>
+              <p class="mt-2.5 sm:mt-3 text-[14.5px] sm:text-[15px] leading-[1.75] text-warm-grey max-w-xl">
+                Pengembangan web (HTML, CSS, JavaScript, Vue.js, Laravel), SEO On-Page &amp; riset dengan Semrush, Google Search Console, Google Analytics, integrasi GTM &amp; Meta Pixel, hingga pelaporan performa trafik.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 05 — PENGALAMAN KERJA (LATAR SOFT PEACH + GRID)
+         ========================================================= -->
+    <section id="experience" class="cv-auto relative py-16 sm:py-24 lg:py-32 bg-peach/70 bg-grid-peach border-y border-accent/30 overflow-hidden">
+      <div class="max-w-editorial mx-auto px-4 sm:px-7 lg:px-10 relative z-10">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 sm:gap-6 mb-10 sm:mb-14 reveal-block">
+          <div>
+            <p class="section-eyebrow text-charcoal/80">PENGALAMAN</p>
+            <h2 class="mt-3 text-[1.7rem] sm:text-4xl lg:text-[2.65rem] font-extrabold tracking-[-0.015em] leading-[1.15] text-charcoal">
+              Perjalanan Profesional Saya
+            </h2>
+          </div>
+          <p class="text-[14.5px] sm:text-[15px] text-charcoal/80 max-w-md leading-[1.75]">
+            Rekam jejak kerja di BUMN perfilman, agensi pengembangan website e-commerce, proyek freelance UI/UX, dan pemrograman web.
+          </p>
+        </div>
+
+        <div class="border-t border-charcoal/20 divide-y divide-charcoal/15">
+
+          <article class="exp-item py-7 sm:py-9 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6 lg:gap-8 items-start">
+            <div class="md:col-span-3">
+              <p class="text-xs sm:text-sm font-bold text-charcoal/80">Agt 2026 &ndash; Feb 2027</p>
+            </div>
+            <div class="md:col-span-4">
+              <h3 class="text-lg sm:text-xl lg:text-[1.35rem] font-bold leading-snug text-charcoal">Web Development &amp; Content Creation</h3>
+              <p class="mt-1 text-sm font-medium text-charcoal/75">PT Produksi Film Negara (Persero)</p>
+            </div>
+            <div class="md:col-span-5 text-[14.5px] sm:text-[15px] leading-[1.75] text-charcoal/85">
+              Mengelola dan mengoptimalkan website IFCA (pemeliharaan, aksesibilitas, performa), merancang serta mempublikasikan artikel, modul pelatihan, landing page, dan berita, sekaligus menerapkan SEO serta menyusun laporan evaluasi pemasaran digital.
+            </div>
+          </article>
+
+          <article class="exp-item py-7 sm:py-9 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6 lg:gap-8 items-start">
+            <div class="md:col-span-3">
+              <p class="text-xs sm:text-sm font-bold text-charcoal/80">Mar 2024 &ndash; Agt 2026</p>
+            </div>
+            <div class="md:col-span-4">
+              <h3 class="text-lg sm:text-xl lg:text-[1.35rem] font-bold leading-snug text-charcoal">Web Development</h3>
+              <p class="mt-1 text-sm font-medium text-charcoal/75">PT Yota Bisnis Indonesia (Prosesin.id)</p>
+            </div>
+            <div class="md:col-span-5 text-[14.5px] sm:text-[15px] leading-[1.75] text-charcoal/85">
+              Mengembangkan dan mengelola website WordPress (Elementor Pro) dan Shopify mulai dari instalasi hingga publikasi, kustomisasi tema/plugin, integrasi pembayaran, optimasi kecepatan, SEO, keamanan, bug fixing, dan koordinasi proyek bersama tim serta klien.
+            </div>
+          </article>
+
+          <article class="exp-item py-7 sm:py-9 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6 lg:gap-8 items-start">
+            <div class="md:col-span-3">
+              <p class="text-xs sm:text-sm font-bold text-charcoal/80">Jun 2022 &ndash; Jan 2024</p>
+            </div>
+            <div class="md:col-span-4">
+              <h3 class="text-lg sm:text-xl lg:text-[1.35rem] font-bold leading-snug text-charcoal">UI/UX Design (Freelance)</h3>
+              <p class="mt-1 text-sm font-medium text-charcoal/75">Jasanya.Tech</p>
+            </div>
+            <div class="md:col-span-5 text-[14.5px] sm:text-[15px] leading-[1.75] text-charcoal/85">
+              Menganalisis profil pengguna website maupun aplikasi, meneliti ekspektasi pengguna saat berinteraksi dengan aplikasi, serta mengambil keputusan desain berdasarkan data yang relevan.
+            </div>
+          </article>
+
+          <article class="exp-item py-7 sm:py-9 grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-6 lg:gap-8 items-start">
+            <div class="md:col-span-3">
+              <p class="text-xs sm:text-sm font-bold text-charcoal/80">Jan 2020 &ndash; Mar 2020</p>
+            </div>
+            <div class="md:col-span-4">
+              <h3 class="text-lg sm:text-xl lg:text-[1.35rem] font-bold leading-snug text-charcoal">Web Programming</h3>
+              <p class="mt-1 text-sm font-medium text-charcoal/75">PT Huntsman Indonesia</p>
+            </div>
+            <div class="md:col-span-5 text-[14.5px] sm:text-[15px] leading-[1.75] text-charcoal/85">
+              Mengembangkan dan memelihara fitur website menggunakan VB.NET serta berkolaborasi dengan tim desain dan back-end untuk memastikan fungsionalitas, UI/UX, keamanan, dan stabilitas sistem.
+            </div>
+          </article>
+
+        </div>
+
+        <div class="mt-10 sm:mt-12 pt-8 sm:pt-10 border-t border-charcoal/20 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 reveal-block">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.12em] text-accent-deep">2021 &ndash; 2025 · Pendidikan</p>
+            <h3 class="mt-1.5 text-base sm:text-lg font-bold text-charcoal">S1 Sistem Informasi</h3>
+            <p class="mt-1 text-sm text-charcoal/80">Universitas Nusa Mandiri · IPK 3.7 / 4.0</p>
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[0.12em] text-accent-deep">2018 &ndash; 2021 · Pendidikan</p>
+            <h3 class="mt-1.5 text-base sm:text-lg font-bold text-charcoal">Rekayasa Perangkat Lunak (RPL)</h3>
+            <p class="mt-1 text-sm text-charcoal/80">SMK Prestasi Prima</p>
+          </div>
+          <div class="sm:col-span-2 md:col-span-1">
+            <p class="text-xs font-bold uppercase tracking-[0.12em] text-accent-deep">Penghargaan</p>
+            <h3 class="mt-1.5 text-base sm:text-lg font-bold text-charcoal">Finalis 1 &mdash; UI/UX Design</h3>
+            <p class="mt-1 text-sm text-charcoal/80">HMTI Universitas Al Azhar Indonesia</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 06 — PORTOFOLIO PILIHAN
+         ========================================================= -->
+    <section id="portfolio" class="cv-auto py-16 sm:py-24 lg:py-32 bg-warm-white">
+      <div class="max-w-editorial mx-auto px-4 sm:px-7 lg:px-10">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-end mb-12 sm:mb-16">
+          <div class="lg:col-span-7 reveal-block">
+            <p class="section-eyebrow">PORTOFOLIO PILIHAN</p>
+            <h2 class="mt-3 text-[1.7rem] sm:text-4xl lg:text-[2.65rem] font-extrabold tracking-[-0.015em] leading-[1.15] text-charcoal">
+              Mengubah Ide Menjadi Pengalaman Digital
+            </h2>
+          </div>
+          <div class="lg:col-span-5 reveal-block">
+            <p class="text-[14.5px] sm:text-base leading-[1.75] text-warm-grey">
+              Proyek pilihan yang mencerminkan pendekatan saya dalam desain, pengembangan web, dan pemecahan masalah nyata.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-y-12 md:gap-x-8 lg:gap-y-16 lg:gap-x-12 items-start">
+
+          <div class="lg:col-span-6 space-y-12 sm:space-y-14 lg:space-y-24 portfolio-col-left">
+
+            <article class="project-card group cursor-pointer" data-project="ifca" tabindex="0" role="button" aria-label="Lihat detail proyek Platform Digital IFCA">
+              <div class="project-media relative aspect-[16/11] rounded-2xl overflow-hidden bg-light-surface border border-charcoal/10">
+                <img src="assets/projects/ifca-pfn.svg" alt="Pratinjau Platform Digital IFCA PT Produksi Film Negara" width="960" height="660" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
+              </div>
+              <div class="mt-5 sm:mt-6 flex items-start justify-between gap-3">
+                <div>
+                  <p class="text-xs font-semibold text-warm-grey">Web Development &amp; SEO &nbsp;/&nbsp; 2026 &ndash; 2027</p>
+                  <h3 class="mt-1.5 text-lg sm:text-xl lg:text-2xl font-bold leading-snug text-charcoal transition-colors duration-300 group-hover:text-accent-deep">
+                    Platform Digital &amp; Ekosistem Konten IFCA
+                  </h3>
+                  <p class="mt-2 text-[14.5px] sm:text-[15px] leading-[1.75] text-warm-grey">
+                    Pengelolaan website, optimasi aksesibilitas, publikasi modul pelatihan &amp; landing page, serta pelaporan performa SEO untuk PT Produksi Film Negara (Persero).
+                  </p>
+                </div>
+                <span class="shrink-0 mt-1 text-charcoal/70 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:text-accent-deep" aria-hidden="true">
+                  <svg class="w-5 h-5" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg>
+                </span>
+              </div>
+            </article>
+
+            <article class="project-card group cursor-pointer" data-project="hallopets" tabindex="0" role="button" aria-label="Lihat detail Sistem POS dan Inventaris Hallopets Depok">
+              <div class="project-media relative aspect-[4/3] rounded-2xl overflow-hidden bg-charcoal border border-charcoal/15">
+                <img src="assets/projects/hallopets-pos.svg" alt="Pratinjau Sistem POS dan Inventaris Web Toko Hallopets Depok" width="960" height="700" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
+              </div>
+              <div class="mt-5 sm:mt-6 flex items-start justify-between gap-3">
+                <div>
+                  <p class="text-xs font-semibold text-warm-grey">Aplikasi Web · Tugas Akhir &nbsp;/&nbsp; 2025</p>
+                  <h3 class="mt-1.5 text-lg sm:text-xl lg:text-2xl font-bold leading-snug text-charcoal transition-colors duration-300 group-hover:text-accent-deep">
+                    Hallopets Depok &mdash; Sistem POS &amp; Inventaris Web
+                  </h3>
+                  <p class="mt-2 text-[14.5px] sm:text-[15px] leading-[1.75] text-warm-grey">
+                    Sistem informasi Point of Sales (POS) dan manajemen inventaris berbasis website untuk Toko Hallopets Depok sebagai Tugas Akhir S1 Universitas Nusa Mandiri.
+                  </p>
+                </div>
+                <span class="shrink-0 mt-1 text-charcoal/70 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:text-accent-deep" aria-hidden="true">
+                  <svg class="w-5 h-5" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg>
+                </span>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="lg:col-span-6 lg:mt-20 space-y-12 sm:space-y-14 lg:space-y-24 portfolio-col-right">
+
+            <article class="project-card group cursor-pointer" data-project="prosesin" tabindex="0" role="button" aria-label="Lihat detail Website E-Commerce Prosesin.id">
+              <div class="project-media relative aspect-[4/3] rounded-2xl overflow-hidden bg-peach/45 border border-charcoal/10">
+                <img src="assets/projects/prosesin-ecommerce.svg" alt="Pratinjau Website WordPress Elementor Pro dan Shopify Prosesin.id" width="960" height="720" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
+              </div>
+              <div class="mt-5 sm:mt-6 flex items-start justify-between gap-3">
+                <div>
+                  <p class="text-xs font-semibold text-warm-grey">WordPress &amp; Shopify &nbsp;/&nbsp; 2024 &ndash; 2026</p>
+                  <h3 class="mt-1.5 text-lg sm:text-xl lg:text-2xl font-bold leading-snug text-charcoal transition-colors duration-300 group-hover:text-accent-deep">
+                    Sistem E-Commerce &amp; Landing Page Konversi
+                  </h3>
+                  <p class="mt-2 text-[14.5px] sm:text-[15px] leading-[1.75] text-warm-grey">
+                    Pengembangan website WordPress (Elementor Pro) dan Shopify lengkap dengan kustomisasi tema, integrasi pembayaran, optimasi kecepatan, serta GTM &amp; Meta Pixel di Prosesin.id.
+                  </p>
+                </div>
+                <span class="shrink-0 mt-1 text-charcoal/70 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:text-accent-deep" aria-hidden="true">
+                  <svg class="w-5 h-5" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg>
+                </span>
+              </div>
+            </article>
+
+            <article class="project-card group cursor-pointer" data-project="jasanya" tabindex="0" role="button" aria-label="Lihat detail Riset dan Desain UI/UX Jasanya.Tech">
+              <div class="project-media relative aspect-[16/11] rounded-2xl overflow-hidden bg-warm-white border border-charcoal/10">
+                <img src="assets/projects/jasanya-uiux.svg" alt="Pratinjau Riset UI/UX Jasanya.Tech dan Kompetisi UAI" width="960" height="660" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
+              </div>
+              <div class="mt-5 sm:mt-6 flex items-start justify-between gap-3">
+                <div>
+                  <p class="text-xs font-semibold text-warm-grey">UI/UX Design · Finalis 1 &nbsp;/&nbsp; 2022 &ndash; 2024</p>
+                  <h3 class="mt-1.5 text-lg sm:text-xl lg:text-2xl font-bold leading-snug text-charcoal transition-colors duration-300 group-hover:text-accent-deep">
+                    Riset UI/UX &amp; Konsep Desain Berbasis Pengguna
+                  </h3>
+                  <p class="mt-2 text-[14.5px] sm:text-[15px] leading-[1.75] text-warm-grey">
+                    Analisis profil dan ekspektasi pengguna untuk proyek Jasanya.Tech serta konsep UI/UX yang meraih Finalis 1 di Kompetisi UI/UX Universitas Al Azhar Indonesia.
+                  </p>
+                </div>
+                <span class="shrink-0 mt-1 text-charcoal/70 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:text-accent-deep" aria-hidden="true">
+                  <svg class="w-5 h-5" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg>
+                </span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 07 — TESTIMONI SLIDER (TANPA FOTO, KLIEN & REKAN)
+         ========================================================= -->
+    <section id="testimonials" class="cv-auto py-16 sm:py-24 lg:py-32 bg-light-surface border-t border-charcoal/10">
+      <div class="max-w-editorial mx-auto px-4 sm:px-7 lg:px-10">
+
+        <!-- Header + Kontrol Slider -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10 sm:mb-12 reveal-block">
+          <div>
+            <p class="section-eyebrow">TESTIMONI</p>
+            <h2 class="mt-3 text-[1.7rem] sm:text-4xl lg:text-[2.65rem] font-extrabold tracking-[-0.015em] leading-[1.15] text-charcoal">
+              Kata Mereka yang Pernah Bekerja Sama
+            </h2>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <span id="testimonial-counter" class="testimonial-counter">01 / 03</span>
+            <button id="testimonial-prev" type="button" aria-label="Testimoni sebelumnya" class="testimonial-nav-btn">
+              <svg class="w-4 h-4" aria-hidden="true"><use href="#ic-arrow-left"/></svg>
+            </button>
+            <button id="testimonial-next" type="button" aria-label="Testimoni berikutnya" class="testimonial-nav-btn">
+              <svg class="w-4 h-4" aria-hidden="true"><use href="#ic-arrow-right"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Kartu Slider Testimoni (Bersih Tanpa Foto — Edit isi slide di js/main.js) -->
+        <div id="testimonial-slider" class="testimonial-card reveal-block" aria-live="polite">
+          <svg class="w-10 h-10 sm:w-12 sm:h-12 text-accent mb-5" aria-hidden="true"><use href="#ic-quote"/></svg>
+
+          <div id="testimonial-body" class="testimonial-body">
+            <blockquote id="testimonial-quote" class="testimonial-quote">
+              &ldquo;Farell sangat rapi dalam menerjemahkan kebutuhan bisnis ke website WordPress &amp; Shopify. Pengerjaan tepat waktu, responsif di HP, dan komunikasinya selalu jelas di setiap revisi.&rdquo;
+            </blockquote>
+
+            <div class="testimonial-footer">
+              <div>
+                <p id="testimonial-author" class="text-base sm:text-lg font-bold text-charcoal">Klien Website E-Commerce</p>
+                <p id="testimonial-role" class="mt-0.5 text-xs sm:text-sm text-warm-grey">Proyek WordPress (Elementor Pro) &amp; Shopify</p>
+              </div>
+
+              <!-- Indikator Slide Bar -->
+              <div id="testimonial-dots" class="testimonial-dots" role="tablist" aria-label="Pilih testimoni">
+                <button type="button" class="testimonial-dot is-active" data-index="0" aria-label="Testimoni 1" aria-selected="true"></button>
+                <button type="button" class="testimonial-dot" data-index="1" aria-label="Testimoni 2" aria-selected="false"></button>
+                <button type="button" class="testimonial-dot" data-index="2" aria-label="Testimoni 3" aria-selected="false"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 08 — AJAKAN KONTAK (CTA POP-OUT RESPONSIF)
+         ========================================================= -->
+    <section id="contact" class="cta-section pt-16 pb-16 sm:pt-20 sm:pb-20 md:pt-28 md:pb-24 lg:pt-36 lg:pb-28 bg-warm-white">
+      <div class="max-w-editorial mx-auto px-4 sm:px-7 lg:px-10">
+        <div class="cta-banner relative rounded-2xl sm:rounded-[28px] bg-peach/80 bg-grid-peach border border-accent/40 overflow-visible">
+          <div class="grid grid-cols-1 md:grid-cols-12 items-center">
+
+            <div class="md:col-span-7 p-6 sm:p-9 md:py-10 md:pl-10 md:pr-4 lg:py-12 lg:pl-14 lg:pr-6 z-10">
+              <p class="section-eyebrow text-charcoal/80">KONTAK</p>
+              <h2 class="mt-3 text-[1.65rem] sm:text-3xl lg:text-[2.65rem] font-extrabold tracking-[-0.015em] leading-[1.15] text-charcoal">
+                Mari Bangun Sesuatu yang Bermakna Bersama
+              </h2>
+              <p class="mt-3.5 sm:mt-4 text-[14.5px] sm:text-base leading-[1.75] text-charcoal/85 max-w-xl">
+                Punya rencana proyek website, kolaborasi, atau peluang kerja? Mari berdiskusi dan wujudkan solusi digital yang tepat guna.
+              </p>
+
+              <div class="mt-6 sm:mt-7 flex flex-wrap items-center gap-3 sm:gap-3.5">
+                <button id="open-contact-modal" type="button" class="magnetic-btn inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3 sm:py-3.5 rounded-full bg-charcoal text-warm-white text-sm sm:text-[15px] font-semibold hover:bg-accent hover:text-charcoal transition-colors duration-300">
+                  <span>Mari Diskusi</span>
+                  <svg class="w-4 h-4 shrink-0" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg>
+                </button>
+                <a href="https://wa.me/6285765025815" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-full bg-warm-white/90 border border-charcoal/15 text-charcoal text-sm font-semibold hover:border-charcoal transition-colors">
+                  <svg class="w-4 h-4 shrink-0" aria-hidden="true"><use href="#ic-whatsapp"/></svg>
+                  <span>WhatsApp</span>
+                </a>
+                <button id="copy-email-btn" type="button" data-email="farelloctariandy123@gmail.com" class="inline-flex items-center gap-1.5 px-2.5 py-2 text-sm font-semibold text-charcoal/85 hover:text-charcoal transition-colors">
+                  <svg class="w-4 h-4 shrink-0" aria-hidden="true"><use href="#ic-copy"/></svg>
+                  <span class="copy-email-label">Salin Email</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="md:col-span-5 relative flex justify-center md:block px-6 pt-1 md:p-0 md:static">
+              <div class="w-[205px] sm:w-[235px] md:w-[255px] lg:w-[325px] xl:w-[350px] md:absolute md:right-5 lg:right-8 xl:right-12 md:bottom-0 pointer-events-none select-none z-20">
+                <img
+                  src="assets/images/farell-portrait.webp"
+                  alt="Farell Octariandy"
+                  width="488"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                  class="cta-portrait block w-full h-auto object-contain object-bottom"
+                />
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       BAGIAN 09 — FOOTER CHARCOAL + ARCHITECTURAL PATTERN + WORDMARK
+       ========================================================= -->
+  <footer class="cv-auto footer-surface relative bg-dark-footer text-warm-white pt-16 sm:pt-20 lg:pt-24 overflow-hidden">
+    <!-- Subtle Architectural Blueprint Pattern (Pure CSS/SVG, 0 Extra Requests) -->
+    <div class="footer-pattern-grid" aria-hidden="true"></div>
+    <div class="footer-pattern-rings" aria-hidden="true"></div>
+    <div class="footer-top-hairline" aria-hidden="true"></div>
+
+    <div class="max-w-editorial mx-auto px-4 sm:px-7 lg:px-10 relative z-10">
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 pb-12 sm:pb-16 border-b border-warm-white/10">
+
+        <div class="sm:col-span-2 lg:col-span-5 space-y-5">
+          <a href="#home" class="inline-block" aria-label="Kembali ke atas">
+            <img src="assets/images/farell-logo.webp" alt="Farell Octariandy" width="320" height="63" loading="lazy" decoding="async" class="h-5 sm:h-6 w-auto object-contain brightness-0 invert" />
+          </a>
+          <p class="text-sm leading-[1.75] text-warm-white/75 max-w-sm">
+            WordPress &amp; Shopify Developer yang berfokus pada desain responsif, kenyamanan UI/UX, dan performa website yang terukur.
+          </p>
+
+          <ul class="space-y-3 text-sm text-warm-white/90 pt-1">
+            <li>
+              <a href="mailto:farelloctariandy123@gmail.com" class="group inline-flex items-center gap-3 hover:text-accent transition-colors break-all sm:break-normal">
+                <span class="footer-contact-icon">
+                  <svg class="w-4 h-4" aria-hidden="true"><use href="#ic-mail"/></svg>
+                </span>
+                <span>farelloctariandy123@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/6285765025815" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-3 hover:text-accent transition-colors">
+                <span class="footer-contact-icon">
+                  <svg class="w-4 h-4" aria-hidden="true"><use href="#ic-whatsapp"/></svg>
+                </span>
+                <span>+62 857-6502-5815</span>
+              </a>
+            </li>
+            <li class="inline-flex items-center gap-3 text-warm-white/75">
+              <span class="footer-contact-icon">
+                <svg class="w-4 h-4" aria-hidden="true"><use href="#ic-map-pin"/></svg>
+              </span>
+              <span>Depok, Jawa Barat, Indonesia</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-4 sm:mb-5">Navigasi</h3>
+          <ul class="space-y-2.5 sm:space-y-3 text-sm text-warm-white/80">
+            <li><a href="#home" class="hover:text-warm-white transition-colors">Beranda</a></li>
+            <li><a href="#about" class="hover:text-warm-white transition-colors">Tentang Saya</a></li>
+            <li><a href="#services" class="hover:text-warm-white transition-colors">Layanan</a></li>
+            <li><a href="#experience" class="hover:text-warm-white transition-colors">Pengalaman</a></li>
+            <li><a href="#portfolio" class="hover:text-warm-white transition-colors">Portofolio</a></li>
+            <li><a href="#testimonials" class="hover:text-warm-white transition-colors">Testimoni</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-4">
+          <h3 class="text-xs font-bold uppercase tracking-[0.14em] text-accent mb-4 sm:mb-5">Layanan &amp; Tautan</h3>
+          <ul class="space-y-2.5 sm:space-y-3 text-sm text-warm-white/80">
+            <li>WordPress &amp; Elementor Pro</li>
+            <li>Kustomisasi Toko Shopify</li>
+            <li>UI/UX Design &amp; Figma ke Web</li>
+            <li>SEO On-Page, GTM &amp; Meta Pixel</li>
+          </ul>
+          <div class="mt-6 flex items-center gap-3">
+            <a href="https://wa.me/6285765025815" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp" class="footer-social-btn">
+              <svg class="w-[18px] h-[18px]" aria-hidden="true"><use href="#ic-whatsapp"/></svg>
+            </a>
+            <a href="mailto:farelloctariandy123@gmail.com" aria-label="Email" title="Email" class="footer-social-btn">
+              <svg class="w-[17px] h-[17px]" aria-hidden="true"><use href="#ic-mail"/></svg>
+            </a>
+            <a href="tel:+6285765025815" aria-label="Telepon" title="Telepon" class="footer-social-btn">
+              <svg class="w-[17px] h-[17px]" aria-hidden="true"><use href="#ic-phone"/></svg>
+            </a>
+            <a href="assets/Farell-Octariandy-CV.pdf" target="_blank" rel="noopener noreferrer" aria-label="Unduh CV PDF" title="Unduh CV (PDF)" class="footer-social-btn">
+              <svg class="w-[17px] h-[17px]" aria-hidden="true"><use href="#ic-file-user"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="py-6 sm:py-7 flex flex-col sm:flex-row items-center justify-between gap-2 sm:gap-4 text-xs text-warm-white/65 text-center sm:text-left">
+        <p>&copy; <span id="current-year">2026</span> Farell Octariandy. Hak cipta dilindungi.</p>
+        <p class="text-warm-white/60">WordPress &middot; Shopify &middot; Laravel &middot; UI/UX</p>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-wrap w-full overflow-hidden select-none pointer-events-none pt-2 -mb-[2.4vw]" aria-hidden="true">
+      <p class="footer-wordmark text-center font-extrabold uppercase tracking-[0.04em] leading-[0.86] text-[20vw] sm:text-[19vw] text-warm-white/[0.06]">
+        FARELL
+      </p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING BUBBLE PANAH KE ATAS (GRADASI + MOTION ANIMASI)
+       ========================================================= -->
+  <button
+    id="back-to-top-btn"
+    type="button"
+    aria-label="Kembali ke atas"
+    title="Kembali ke atas"
+    class="floating-top-btn fixed bottom-6 right-5 sm:bottom-8 sm:right-8 z-40"
+  >
+    <span class="floating-top-inner">
+      <svg class="floating-top-arrow w-5 h-5" aria-hidden="true"><use href="#ic-arrow-up"/></svg>
+    </span>
+  </button>
+
+  <!-- =========================================================
+       MODAL DETAIL PROYEK
+       ========================================================= -->
+  <div id="project-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 sm:p-6 bg-charcoal/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel relative w-full max-w-3xl max-h-[88svh] overflow-y-auto rounded-2xl bg-warm-white border border-charcoal/15 shadow-2xl" data-lenis-prevent>
+      <div class="sticky top-0 z-10 flex items-center justify-between px-6 sm:px-8 py-4 bg-warm-white/95 border-b border-charcoal/10">
+        <span id="modal-category" class="text-xs font-bold uppercase tracking-[0.12em] text-accent-deep"></span>
+        <button id="close-project-modal" type="button" aria-label="Tutup jendela" class="w-9 h-9 rounded-full border border-charcoal/15 flex items-center justify-center text-charcoal hover:bg-charcoal hover:text-warm-white transition-colors">
+          <svg class="w-4 h-4" aria-hidden="true"><use href="#ic-close"/></svg>
+        </button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-6">
+        <div class="rounded-xl overflow-hidden border border-charcoal/10 bg-light-surface">
+          <img id="modal-image" src="" alt="" width="960" height="660" class="w-full h-auto object-cover" />
+        </div>
+        <div>
+          <p id="modal-meta" class="text-xs font-semibold text-warm-grey"></p>
+          <h3 id="modal-title" class="mt-1.5 text-2xl sm:text-3xl font-bold leading-snug text-charcoal"></h3>
+          <p id="modal-summary" class="mt-3 text-[15px] sm:text-base leading-[1.75] text-warm-grey"></p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-5 border-t border-charcoal/10">
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-[0.12em] text-charcoal mb-3">Tanggung Jawab Utama</h4>
+            <ul id="modal-points" class="space-y-2 text-sm leading-relaxed text-charcoal/85 list-disc pl-4"></ul>
+          </div>
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-[0.12em] text-charcoal mb-3">Teknologi &amp; Lingkup</h4>
+            <div id="modal-tags" class="flex flex-wrap gap-2"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL KONTAK CEPAT
+       ========================================================= -->
+  <div id="contact-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 sm:p-6 bg-charcoal/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="modal-panel relative w-full max-w-lg max-h-[88svh] overflow-y-auto rounded-2xl bg-warm-white border border-charcoal/15 shadow-2xl p-6 sm:p-8" data-lenis-prevent>
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <p class="section-eyebrow">KONTAK LANGSUNG</p>
+          <h3 id="contact-modal-title" class="mt-2 text-2xl font-bold text-charcoal">Mulai Diskusi Proyek</h3>
+        </div>
+        <button id="close-contact-modal" type="button" aria-label="Tutup dialog kontak" class="w-9 h-9 rounded-full border border-charcoal/15 flex items-center justify-center text-charcoal hover:bg-charcoal hover:text-warm-white transition-colors">
+          <svg class="w-4 h-4" aria-hidden="true"><use href="#ic-close"/></svg>
+        </button>
+      </div>
+
+      <p class="mt-3 text-sm leading-[1.7] text-warm-grey">
+        Hubungi langsung lewat email atau WhatsApp, atau tulis ringkasan kebutuhan proyek Anda di bawah ini.
+      </p>
+
+      <form id="quick-contact-form" class="mt-6 space-y-4">
+        <div>
+          <label for="sender-name" class="block text-xs font-bold uppercase tracking-[0.1em] text-charcoal mb-1.5">Nama Anda</label>
+          <input id="sender-name" type="text" required placeholder="Contoh: Budi Santoso" class="w-full px-4 py-2.5 rounded-xl bg-light-surface border border-charcoal/15 text-sm text-charcoal focus:outline-none focus:border-accent" />
+        </div>
+        <div>
+          <label for="project-type" class="block text-xs font-bold uppercase tracking-[0.1em] text-charcoal mb-1.5">Kebutuhan Proyek</label>
+          <select id="project-type" class="w-full px-4 py-2.5 rounded-xl bg-light-surface border border-charcoal/15 text-sm text-charcoal focus:outline-none focus:border-accent">
+            <option>Website WordPress / Elementor Pro</option>
+            <option>Kustomisasi Toko Shopify</option>
+            <option>Desain UI/UX &amp; Figma ke Website</option>
+            <option>SEO, Optimasi Kecepatan &amp; GTM/Meta Pixel</option>
+            <option>Kolaborasi / Rekrutmen Full-Time</option>
+          </select>
+        </div>
+        <div>
+          <label for="project-message" class="block text-xs font-bold uppercase tracking-[0.1em] text-charcoal mb-1.5">Detail Singkat</label>
+          <textarea id="project-message" rows="3" required placeholder="Ceritakan target waktu, kebutuhan website, atau ruang lingkup proyek..." class="w-full px-4 py-2.5 rounded-xl bg-light-surface border border-charcoal/15 text-sm text-charcoal focus:outline-none focus:border-accent resize-none"></textarea>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 pt-1">
+          <button type="submit" class="flex-1 py-3 px-5 rounded-full bg-charcoal text-warm-white text-sm font-semibold hover:bg-accent hover:text-charcoal transition-colors">
+            Kirim via Email
+          </button>
+          <a href="https://wa.me/6285765025815" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-5 rounded-full bg-peach text-charcoal text-sm font-semibold hover:bg-accent transition-colors">
+            <svg class="w-4 h-4 shrink-0" aria-hidden="true"><use href="#ic-whatsapp"/></svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Non-Render-Blocking Deferred Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

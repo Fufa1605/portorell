@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" fill="none">
+  <rect width="960" height="720" fill="#FFE0C2" fill-opacity="0.45"/>
+  <!-- Architectural Grid -->
+  <g stroke="#B86220" stroke-opacity="0.08" stroke-width="1">
+    <path d="M80 0V720M160 0V720M240 0V720M320 0V720M400 0V720M480 0V720M560 0V720M640 0V720M720 0V720M800 0V720M880 0V720"/>
+    <path d="M0 80H960M0 160H960M0 240H960M0 320H960M0 400H960M0 480H960M0 560H960M0 640H960"/>
+  </g>
+
+  <!-- Main Desktop Storefront Card -->
+  <g filter="url(#shadow2)">
+    <rect x="64" y="64" width="668" height="528" rx="14" fill="#FFF9F3" stroke="#252525" stroke-opacity="0.12" stroke-width="1.5"/>
+    <path d="M64 78C64 70.268 70.268 64 78 64H718C725.732 64 732 70.268 732 78V104H64V78Z" fill="#F2EFEB"/>
+    <circle cx="88" cy="84" r="4.5" fill="#252525" fill-opacity="0.25"/>
+    <circle cx="104" cy="84" r="4.5" fill="#252525" fill-opacity="0.25"/>
+    <circle cx="120" cy="84" r="4.5" fill="#252525" fill-opacity="0.25"/>
+    <text x="398" y="88" text-anchor="middle" fill="#85817B" font-family="Manrope, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.08em">WORDPRESS ELEMENTOR PRO · SHOPIFY STOREFRONTS</text>
+
+    <!-- Storefront Top Strip -->
+    <text x="98" y="144" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="800" letter-spacing="0.06em">PROSESIN.ID SYSTEMS</text>
+    <rect x="576" y="126" width="120" height="28" rx="14" fill="#F4A261"/>
+    <text x="636" y="144" text-anchor="middle" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700">Checkout Ready</text>
+    <line x1="98" y1="168" x2="696" y2="168" stroke="#252525" stroke-opacity="0.08"/>
+
+    <!-- Hero Banner inside Storefront -->
+    <rect x="98" y="190" width="598" height="176" rx="12" fill="#252525"/>
+    <text x="130" y="232" fill="#F4A261" font-family="Manrope, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.1em">CONVERSION-FOCUSED LANDING PAGE</text>
+    <text x="130" y="268" fill="#FFF9F3" font-family="Plus Jakarta Sans, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.02em">Fast, Responsive E-Commerce</text>
+    <text x="130" y="295" fill="#B5AFA6" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5">Custom Themes · Payment Gateways · Speed &amp; Security Hardening</text>
+    <rect x="130" y="316" width="128" height="30" rx="15" fill="#F4A261"/>
+    <text x="194" y="335" text-anchor="middle" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">Live Launch</text>
+
+    <!-- Product / System Feature Cards -->
+    <rect x="98" y="390" width="186" height="168" rx="10" fill="#F2EFEB"/>
+    <rect x="116" y="408" width="150" height="72" rx="7" fill="#FFE0C2" fill-opacity="0.7"/>
+    <text x="191" y="449" text-anchor="middle" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">Elementor Pro</text>
+    <text x="116" y="504" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">Custom Sections</text>
+    <text x="116" y="524" fill="#85817B" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">Responsive Grid &amp; SEO</text>
+
+    <rect x="304" y="390" width="186" height="168" rx="10" fill="#F2EFEB"/>
+    <rect x="322" y="408" width="150" height="72" rx="7" fill="#252525"/>
+    <text x="397" y="449" text-anchor="middle" fill="#FFF9F3" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">Shopify Theme</text>
+    <text x="322" y="504" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">Payment Flow</text>
+    <text x="322" y="524" fill="#85817B" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">Plugin &amp; Checkout API</text>
+
+    <rect x="510" y="390" width="186" height="168" rx="10" fill="#F2EFEB"/>
+    <rect x="528" y="408" width="150" height="72" rx="7" fill="#F4A261" fill-opacity="0.3"/>
+    <text x="603" y="449" text-anchor="middle" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800">GTM &amp; Pixel</text>
+    <text x="528" y="504" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">Event Tracking</text>
+    <text x="528" y="524" fill="#85817B" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5">Conversion Telemetry</text>
+  </g>
+
+  <!-- Overlapping Mobile Responsive Preview -->
+  <g filter="url(#shadow2)">
+    <rect x="664" y="256" width="232" height="404" rx="26" fill="#252525" stroke="#FFF9F3" stroke-width="4"/>
+    <rect x="748" y="272" width="64" height="6" rx="3" fill="#464440"/>
+    <rect x="680" y="294" width="200" height="348" rx="16" fill="#FFF9F3"/>
+    <text x="698" y="324" fill="#F4A261" font-family="Manrope, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.08em">MOBILE FIRST</text>
+    <text x="698" y="348" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="800">Responsive UI</text>
+    <rect x="698" y="366" width="164" height="96" rx="10" fill="#FFE0C2"/>
+    <text x="780" y="410" text-anchor="middle" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Fast Load</text>
+    <text x="780" y="428" text-anchor="middle" fill="#85817B" font-family="Plus Jakarta Sans, sans-serif" font-size="10">Caching &amp; Asset Opt</text>
+    <rect x="698" y="480" width="164" height="46" rx="8" fill="#F2EFEB"/>
+    <circle cx="718" cy="503" r="8" fill="#F4A261"/>
+    <rect x="736" y="495" width="96" height="6" rx="3" fill="#252525"/>
+    <rect x="736" y="507" width="68" height="5" rx="2.5" fill="#85817B" fill-opacity="0.5"/>
+    <rect x="698" y="538" width="164" height="46" rx="8" fill="#F2EFEB"/>
+    <circle cx="718" cy="561" r="8" fill="#252525"/>
+    <rect x="736" y="553" width="108" height="6" rx="3" fill="#252525"/>
+    <rect x="736" y="565" width="76" height="5" rx="2.5" fill="#85817B" fill-opacity="0.5"/>
+    <rect x="698" y="598" width="164" height="30" rx="15" fill="#252525"/>
+    <text x="780" y="617" text-anchor="middle" fill="#FFF9F3" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="700">Publish Store</text>
+  </g>
+
+  <defs>
+    <filter id="shadow2" x="40" y="44" width="880" height="640" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#252525" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+</svg>

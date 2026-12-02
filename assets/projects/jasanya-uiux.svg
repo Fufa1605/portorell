@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" fill="none">
+  <rect width="960" height="660" fill="#FFF9F3"/>
+  <!-- Design Canvas Dot Grid -->
+  <g stroke="#252525" stroke-opacity="0.06" stroke-width="1">
+    <path d="M60 0V660M120 0V660M180 0V660M240 0V660M300 0V660M360 0V660M420 0V660M480 0V660M540 0V660M600 0V660M660 0V660M720 0V660M780 0V660M840 0V660M900 0V660"/>
+    <path d="M0 60H960M0 120H960M0 180H960M0 240H960M0 300H960M0 360H960M0 420H960M0 480H960M0 540H960M0 600H960"/>
+  </g>
+
+  <!-- Top Left Research Frame -->
+  <g filter="url(#shadow4)">
+    <rect x="64" y="64" width="336" height="236" rx="12" fill="#F2EFEB" stroke="#252525" stroke-opacity="0.1"/>
+    <rect x="86" y="86" width="114" height="22" rx="11" fill="#FFE0C2"/>
+    <text x="143" y="100.5" text-anchor="middle" fill="#252525" font-family="Manrope, sans-serif" font-size="9.5" font-weight="800">USER RESEARCH</text>
+    <text x="86" y="138" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="800">Persona &amp; Expectation</text>
+    <text x="86" y="160" fill="#85817B" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">Jasanya.Tech · Web &amp; App Audits</text>
+    <rect x="86" y="182" width="292" height="44" rx="8" fill="#FFF9F3"/>
+    <circle cx="108" cy="204" r="10" fill="#F4A261"/>
+    <rect x="128" y="197" width="160" height="6" rx="3" fill="#252525"/>
+    <rect x="128" y="209" width="112" height="5" rx="2.5" fill="#85817B" fill-opacity="0.5"/>
+    <rect x="86" y="236" width="292" height="44" rx="8" fill="#FFF9F3"/>
+    <circle cx="108" cy="258" r="10" fill="#252525"/>
+    <rect x="128" y="251" width="180" height="6" rx="3" fill="#252525"/>
+    <rect x="128" y="263" width="134" height="5" rx="2.5" fill="#85817B" fill-opacity="0.5"/>
+  </g>
+
+  <!-- Connector Arrow -->
+  <path d="M400 182H466" stroke="#F4A261" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="466" cy="182" r="4.5" fill="#F4A261"/>
+
+  <!-- Bottom Left Recognition Badge -->
+  <g filter="url(#shadow4)">
+    <rect x="64" y="330" width="336" height="266" rx="12" fill="#252525"/>
+    <rect x="88" y="356" width="124" height="24" rx="12" fill="#F4A261"/>
+    <text x="150" y="372" text-anchor="middle" fill="#252525" font-family="Manrope, sans-serif" font-size="10" font-weight="800">1ST FINALIST</text>
+    <text x="88" y="422" fill="#FFF9F3" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.02em">UI/UX Design</text>
+    <text x="88" y="450" fill="#FFF9F3" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.02em">Competition</text>
+    <text x="88" y="482" fill="#A9A39B" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Himpunan Mahasiswa Teknik Informatika</text>
+    <text x="88" y="500" fill="#A9A39B" font-family="Plus Jakarta Sans, sans-serif" font-size="12">Universitas Al Azhar Indonesia</text>
+    <line x1="88" y1="532" x2="376" y2="532" stroke="#FFF9F3" stroke-opacity="0.12"/>
+    <text x="88" y="562" fill="#FFE0C2" font-family="Manrope, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.06em">HUMAN-CENTERED PRODUCT CONCEPT</text>
+  </g>
+
+  <!-- Right High-Craft Figma Artboard Pair -->
+  <g filter="url(#shadow4)">
+    <!-- Frame Selection Outline -->
+    <rect x="466" y="64" width="430" height="532" rx="14" fill="#FFE0C2" fill-opacity="0.4" stroke="#F4A261" stroke-width="1.5"/>
+    <rect x="466" y="44" width="166" height="20" rx="4" fill="#F4A261"/>
+    <text x="549" y="57.5" text-anchor="middle" fill="#252525" font-family="Manrope, sans-serif" font-size="9.5" font-weight="800">FIGMA · DESIGN SYSTEM</text>
+
+    <!-- Screen 1 -->
+    <rect x="494" y="96" width="182" height="360" rx="20" fill="#FFF9F3" stroke="#252525" stroke-opacity="0.12" stroke-width="1.5"/>
+    <rect x="512" y="118" width="60" height="14" rx="7" fill="#FFE0C2"/>
+    <text x="512" y="156" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">User Flow</text>
+    <rect x="512" y="172" width="146" height="104" rx="10" fill="#252525"/>
+    <circle cx="540" cy="200" r="10" fill="#F4A261"/>
+    <rect x="526" y="224" width="96" height="7" rx="3.5" fill="#FFF9F3"/>
+    <rect x="526" y="239" width="68" height="6" rx="3" fill="#FFF9F3" fill-opacity="0.45"/>
+    <rect x="512" y="290" width="146" height="64" rx="10" fill="#F2EFEB"/>
+    <rect x="526" y="308" width="90" height="7" rx="3.5" fill="#252525"/>
+    <rect x="526" y="324" width="114" height="6" rx="3" fill="#85817B" fill-opacity="0.5"/>
+    <rect x="512" y="370" width="146" height="64" rx="10" fill="#F2EFEB"/>
+    <rect x="526" y="388" width="76" height="7" rx="3.5" fill="#252525"/>
+    <rect x="526" y="404" width="108" height="6" rx="3" fill="#85817B" fill-opacity="0.5"/>
+
+    <!-- Screen 2 -->
+    <rect x="692" y="136" width="182" height="360" rx="20" fill="#FFF9F3" stroke="#252525" stroke-opacity="0.12" stroke-width="1.5"/>
+    <text x="710" y="170" fill="#F4A261" font-family="Manrope, sans-serif" font-size="9.5" font-weight="800">PROTOTYPE</text>
+    <text x="710" y="192" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">Figma → Web</text>
+    <rect x="710" y="210" width="146" height="76" rx="10" fill="#FFE0C2"/>
+    <rect x="726" y="232" width="102" height="8" rx="4" fill="#252525"/>
+    <rect x="726" y="248" width="74" height="6" rx="3" fill="#252525" fill-opacity="0.4"/>
+    <rect x="710" y="302" width="68" height="72" rx="10" fill="#F2EFEB"/>
+    <rect x="788" y="302" width="68" height="72" rx="10" fill="#252525"/>
+    <rect x="710" y="390" width="146" height="36" rx="18" fill="#F4A261"/>
+    <text x="783" y="412" text-anchor="middle" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">Validated UI</text>
+    <rect x="710" y="440" width="146" height="36" rx="10" fill="#F2EFEB"/>
+    <text x="783" y="462" text-anchor="middle" fill="#85817B" font-family="Manrope, sans-serif" font-size="10" font-weight="700">Responsive Tokens</text>
+
+    <!-- Bottom Color & Type Swatch Strip -->
+    <rect x="494" y="518" width="380" height="54" rx="10" fill="#FFF9F3"/>
+    <circle cx="522" cy="545" r="11" fill="#F4A261"/>
+    <circle cx="552" cy="545" r="11" fill="#FFE0C2"/>
+    <circle cx="582" cy="545" r="11" fill="#252525"/>
+    <circle cx="612" cy="545" r="11" fill="#F2EFEB" stroke="#252525" stroke-opacity="0.15"/>
+    <text x="646" y="549" fill="#252525" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700">Component System · 8pt Grid</text>
+  </g>
+
+  <defs>
+    <filter id="shadow4" x="44" y="40" width="872" height="580" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#252525" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+</svg>
